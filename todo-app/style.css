@@ -1,0 +1,129 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  padding: 1rem;
+}
+
+
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+}
+
+nav button {
+  margin: 0.2rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #0077cc;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #005fa3;
+}
+
+
+
+
+
+/* Task Input */
+.task-input {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+}
+
+.task-input button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #28a745;
+  color: white;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.task-input button:hover {
+  background: #218838;
+}
+
+
+
+
+/* Task List */
+.task-list ul {
+  list-style: none;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  margin-bottom: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-list li button {
+  margin-left: 0.5rem;
+  border: none;
+  background: #dc3545;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-list li button:hover {
+  background: #b52a37;
+}
+
+#empty-state {
+  text-align: center;
+  color: #666;
+  margin-top: 1rem;
+}
+
+
+
+
+/* Responsiveness */
+@media (min-width: 600px) {
+  .task-input {
+    max-width: 500px;
+    margin: 0 auto 1rem auto;
+  }
+
+  .task-list ul {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
